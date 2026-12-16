@@ -11,7 +11,7 @@ I build business tools that make management, accounting and decisions simpler.
 
 ### Currently building
 
-**[ComptaOpen](https://github.com/comptaopen)**, open accounting for growing businesses.
+**[ComptaOpen](https://comptaopen.com/)**, open accounting for growing businesses.
 Fiscal law, SYSCOHADA resources and reliable references, made accessible to the companies,
 accountants and students who need them in Benin.
 
